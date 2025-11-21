@@ -1,22 +1,22 @@
-# Elpis App Privacy and Terms of Use
+# Bible App Privacy and Terms of Use
 Privacy Policy
 Privacy Policy
 
-Developed by Kenan Sezginbaş, Elpis is offered as a completely free app. This SERVICE is provided by Kenan Sezginbaş without any cost and is designed for immediate use.
+Developed by Kenan Sezginbaş, Bible App is offered as a completely free app. This SERVICE is provided by Kenan Sezginbaş without any cost and is designed for immediate use.
 
-This document is intended to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information for those who decide to use our Service, Elpis.
+This document is intended to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information for those who decide to use our Service, Bible App.
 
-By choosing to use Elpis, you agree to the collection and use of information in accordance with this policy. The Personal Information we collect is used for providing and improving Elpis. We will not use or share your information with anyone except as described in this Privacy Policy.
+By choosing to use Bible App, you agree to the collection and use of information in accordance with this policy. The Personal Information we collect is used for providing and improving Bible App. We will not use or share your information with anyone except as described in this Privacy Policy.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible in Elpis, unless otherwise defined in this Privacy Policy.
+The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible in Bible App, unless otherwise defined in this Privacy Policy.
 
 Information Collection and Use
 
-For a better experience while using Elpis, we may require you to provide us with certain personally identifiable information, including but not limited to your name and email address. The information we request will be retained on your device and is not collected by us in any way.
+For a better experience while using Bible App, we may require you to provide us with certain personally identifiable information, including but not limited to your name and email address. The information we request will be retained on your device and is not collected by us in any way.
 
-Elpis does utilize third-party services that may collect information used to identify you.
+Bible App does utilize third-party services that may collect information used to identify you.
 
-Links to Privacy Policies of Third-Party Service Providers Used by Elpis
+Links to Privacy Policies of Third-Party Service Providers Used by Bible App
 
 AdMob
 Crashlytics
@@ -35,4 +35,4 @@ If you have any questions or suggestions about our Privacy Policy, do not hesita
 Terms of Use
 Terms of Use
 
-Your use of Elpis is subject to these Terms. By using the app, you agree to adhere to these terms.
+Your use of Bible App is subject to these Terms. By using the app, you agree to adhere to these terms.
